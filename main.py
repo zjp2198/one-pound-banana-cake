@@ -10,13 +10,13 @@ import os
 
 RECIPE = """Heat oven to 350\u00b0F (175\u00b0C). Grease a 9x13-inch pan.
 
-Beat 1 lb (454 g) butter, softened, with 1 lb (454 g) sugar for 3 minutes until pale. Beat in 1 lb (454 g) eggs (about 9 large), one at a time. Mash 1 lb (454 g) very ripe bananas (about 4) with 1 tsp vanilla; stir in. Fold in 1 lb (454 g) flour, 2 tsp baking powder and 1/2 tsp salt, just until no dry streaks remain.
+Beat 1 lb (454 g) softened butter with 1 lb (454 g) sugar for 3 minutes until pale. Beat in 1 lb (454 g) eggs (about 9) one at a time. Mash 1 lb (454 g) very ripe bananas (about 4) and 1 tsp vanilla; stir in. Fold in 1 lb (454 g) flour, 2 tsp baking powder, 1/2 tsp salt until no dry streaks remain.
 
-Bake 40-45 minutes until golden, the centre springs back, and a skewer comes out with a few moist crumbs. Cool 15 minutes, then turn out. Serve warm: buttery and banana-scented.
+Bake 40-45 minutes until golden, the centre springs back and a skewer shows a few moist crumbs. Cool 15 minutes; turn out. Serve warm: buttery and banana-scented, a tender crumb that melts in your mouth.
 
 VARIATIONS
 1. Spiced walnut: add 1 tsp cinnamon, 1/2 tsp nutmeg, 1 cup walnuts.
-2. Chocolate swirl: mix 1/2 cup cocoa into half the batter and marble it.
+2. Chocolate swirl: mix 1/2 cup cocoa into half the batter; marble it.
 
 TIPS
 1. Moist crumb: use black-skinned bananas; their sugars and moisture keep it tender for days.
